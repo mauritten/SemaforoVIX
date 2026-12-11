@@ -1,5 +1,6 @@
 # 🚦 Semáforo VIX, cuando no operar en los mercados
 link directo: https://semaforovix.streamlit.app/
+
 Aplicación interactiva y autoactualizable en Python (**SQLite + Plotly + Streamlit**) que calcula diariamente el **Rolling Yield a 30 días** de la estructura temporal de futuros del VIX, lo compara contra su **mediana móvil causal de 1 año (252 sesiones)** y lo muestra junto a la curva del **S&P 500 (SPX)** con zoom y cursor sincronizados.
 
 Ayuda a principiantes a entender cuando quedarse solo como espectadores y no operar en situacion de backwardation, sobretodo si solamente operan long.
